@@ -21,4 +21,17 @@ if operation == "add":
     output= add(num1, num2)
     print(output)
 
+elif operation == "diff":
+    output=diff(num1, num2)
+    print(output)
+else:
+    output = mul(num1, num2)
+    print(output)
+
+
+        
+     
+
+ 
+
 
